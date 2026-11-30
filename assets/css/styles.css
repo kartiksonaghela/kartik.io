@@ -738,17 +738,20 @@ img {
 /*==================== SERVICES ====================*/
 .services__container {
   gap: 1.5rem;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .services__content {
   position: relative;
   background-color: var(--container-color);
-  padding: 3.5rem .5rem 1.25rem 1.5rem;
-  border-radius: .25rem;
+  display: flex;
+  min-height: 220px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 2rem;
+  border-radius: .75rem;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
   transition: .3s;
-  overflow: hidden;
 }
 
 .services__content:hover {
@@ -764,8 +767,14 @@ img {
 
 .services__title {
   font-size: var(--h3-font-size);
-  margin-bottom: var(--mb-1);
+  margin-bottom: var(--mb-0-75);
   font-weight: var(--font-medium);
+}
+
+.services__description {
+  font-size: var(--small-font-size);
+  line-height: 1.7;
+  color: var(--text-color);
 }
 
 .services__button {
@@ -1141,11 +1150,11 @@ img {
     gap: .5rem;
   }
   .services__container {
-    grid-template-columns: max-content;
+    grid-template-columns: minmax(0, 1fr);
     justify-content: center;
   }
   .services__content {
-    padding-right: 3.5rem;
+    padding: 1.5rem;
   }
   .services__modal {
     padding: 0 .5rem;
@@ -1274,17 +1283,14 @@ img {
     grid-template-columns: .5fr;
   }
   .services__container {
-    grid-template-columns: repeat(3, 218px);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     justify-content: center;
   }
   .services__icon {
     font-size: 2rem;
   }
   .services__content {
-    padding: 6rem 0 2rem 2.5rem;
-  }
-  .services__modal-content {
-    width: 450px;
+    padding: 2rem;
   }
   .portfolio__img {
     width: 320px;
@@ -1340,7 +1346,7 @@ img {
     transform: translateX(-6rem);
   }
   .services__container {
-    grid-template-columns: repeat(3, 238px);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .portfolio__content {
     column-gap: 5rem;

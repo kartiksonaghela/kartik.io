@@ -285,7 +285,7 @@ img{
     &__blob{
         width: 200px;
         fill: var(--first-color);
-        
+
         &-img{
             width: 170px;
         }
@@ -583,17 +583,20 @@ img{
 .services{
     &__container{
         gap: 1.5rem;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: minmax(0, 1fr);
     }
     &__content{
         position: relative;
         background-color: var(--container-color);
-        padding: 3.5rem .5rem 1.25rem 1.5rem;
-        border-radius: .25rem;
+        display: flex;
+        min-height: 220px;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 2rem;
+        border-radius: .75rem;
         box-shadow: 0 2px 4px rgba(0,0,0,.15);
         transition: .3s;
-        overflow: hidden;
-        
+
         &:hover{
             box-shadow: 0 4px 8px rgba(0,0,0,.15);
         }
@@ -606,8 +609,13 @@ img{
     }
     &__title{
         font-size: var(--h3-font-size);
-        margin-bottom: var(--mb-1);
+        margin-bottom: var(--mb-0-75);
         font-weight: var(--font-medium);
+    }
+    &__description{
+        font-size: var(--small-font-size);
+        line-height: 1.7;
+        color: var(--text-color);
     }
     &__button{
         cursor: pointer;
@@ -959,11 +967,11 @@ img{
 
     .services{
         &__container{
-            grid-template-columns: max-content;
+            grid-template-columns: minmax(0, 1fr);
             justify-content: center;
         }
         &__content{
-            padding-right: 3.5rem;
+            padding: 1.5rem;
         }
         &__modal{
             padding: 0 .5rem;
@@ -1126,17 +1134,14 @@ img{
 
     .services{
         &__container{
-            grid-template-columns: repeat(3, 218px);
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             justify-content: center;
         }
         &__icon{
             font-size: 2rem;
         }
         &__content{
-            padding: 6rem 0 2rem 2.5rem;
-        }
-        &__modal-content{
-            width: 450px;
+            padding: 2rem;
         }
     }
 
@@ -1206,7 +1211,7 @@ img{
     }
 
     .services__container{
-        grid-template-columns: repeat(3, 238px);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 
     .portfolio__content{
