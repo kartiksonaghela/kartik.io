@@ -9,7 +9,7 @@
         dl, ml, deeplearning, machinelearning, DeepLearning, MachineLearning, research, machine learning india, 
         india, R&D, Kartik,">
         <meta name="author" content="Kartik Sonaghela">
-        <meta name="description" content="Kartik Sonaghela | AI and machine learning, agentic AI, generative AI, LLMs, and RAG.">
+        <meta name="description" content="Kartik Sonaghela | AI and machine learning, agentic AI, generative AI, LLMs, RAG, and reliable AI systems.">
 
         <link rel="icon" href="./assets/img/favicon.png">
         <link rel="stylesheet" href="https://unicons.iconscout.com/release/v3.0.6/css/line.css">
@@ -156,7 +156,7 @@
 
                     <div class="about__data">
                         <p class="about__description">
-                            I have 5+ years of experience building machine learning and AI solutions, from predictive models to RAG applications and multi-agent systems. My work combines data science with practical AI engineering, with a focus on reliable systems that solve real problems.
+                            I have 5+ years of experience building machine learning and AI solutions, from predictive models to RAG applications and multi-agent systems. My recent work focuses on making AI applications more reliable through evaluation, observability, guardrails, and practical deployment workflows.
                         </p>
 
                         <div class="about__info" style="display: flex; justify-content: center; gap: 2rem;">
@@ -244,6 +244,11 @@
                                 </div>
                                 <div class="skills__data">
                                     <div class="skills__titles">
+                                        <h3 class="skills__name">LLMOps</h3>
+                                    </div>
+                                </div>
+                                <div class="skills__data">
+                                    <div class="skills__titles">
                                         <h3 class="skills__name">AI-Agents</h3>
                                         
                                     </div>
@@ -296,7 +301,7 @@
                                 <i class="uil uil-fire skills__icon"></i>
 
                                 <div>
-                                <h1 class="skills__title">Frameworks</h1>
+                                <h1 class="skills__title">Frameworks &amp; LLM Tooling</h1>
                                     <span class="skills__subtitle">Core skills</span>
                                 </div>
                                 
@@ -332,6 +337,26 @@
                                             <h3 class="skills__name">FastAPI</h3>
                                         </div>
                                     </div>
+                                    <div class="skills__data">
+                                        <div class="skills__titles">
+                                            <h3 class="skills__name">Streamlit</h3>
+                                        </div>
+                                    </div>
+                                    <div class="skills__data">
+                                        <div class="skills__titles">
+                                            <h3 class="skills__name">Guardrails AI</h3>
+                                        </div>
+                                    </div>
+                                    <div class="skills__data">
+                                        <div class="skills__titles">
+                                            <h3 class="skills__name">Langfuse</h3>
+                                        </div>
+                                    </div>
+                                    <div class="skills__data">
+                                        <div class="skills__titles">
+                                            <h3 class="skills__name">DeepEval</h3>
+                                        </div>
+                                    </div>
                                 </div>
                         </div>
                     </div>
@@ -355,6 +380,7 @@
                                 <div class="skills__data"><div class="skills__titles"><h3 class="skills__name">MongoDB Atlas</h3></div></div>
                                 <div class="skills__data"><div class="skills__titles"><h3 class="skills__name">Redis</h3></div></div>
                                 <div class="skills__data"><div class="skills__titles"><h3 class="skills__name">Qdrant</h3></div></div>
+                                <div class="skills__data"><div class="skills__titles"><h3 class="skills__name">Chroma</h3></div></div>
                             </div>
                         </div>
     
@@ -420,6 +446,11 @@
                                         
                                     </div>
                                     
+                                </div>
+                                <div class="skills__data">
+                                    <div class="skills__titles">
+                                        <h3 class="skills__name">DagsHub</h3>
+                                    </div>
                                 </div>
     
                             </div>
@@ -560,7 +591,7 @@
 
             <section class="services section" id="services">
                 <h2 class="section__title">Services</h2>
-                <span class="section__subtitle">AI, machine learning, and LLM solutions</span>
+                <span class="section__subtitle">AI, machine learning, and reliable LLM solutions</span>
 
                 <div class="services__container container grid">
                     <article class="services__content">
@@ -578,17 +609,45 @@
                     <article class="services__content">
                         <i class="uil uil-robot services__icon" aria-hidden="true"></i>
                         <h3 class="services__title">Agentic AI Systems</h3>
-                        <p class="services__description">Multi-agent workflows with tool use, human approvals, and production monitoring.</p>
+                        <p class="services__description">Multi-agent workflows with tool use, guardrails, evaluation, observability, and deployment workflows.</p>
                     </article>
                 </div>
             </section>
 
             <section class="portfolio section" id="portfolio">
                 <h2 class="section__title">Projects</h2>
-                <span class="section__subtitle">My works, projects & contributions</span>
+                <span class="section__subtitle">Selected AI, RAG, agentic AI, and machine learning projects</span>
             
                 <div class="portfolio__container container swiper-container">
                     <div class="swiper-wrapper">
+
+                        <div class="portfolio__content grid swiper-slide">
+                            <img src="./assets/img/hiring-assistant.webp" alt="AI hiring assistant workflow" class="portfolio__img">
+                            <div class="portfolio__data">
+                                <h3 class="portfolio__title">AI Hiring Assistant</h3>
+                                <p class="portfolio__description">
+                                    Built a recruiter-facing plan-and-execute agent that screens resumes against job requirements, validates candidate scores, updates a tracker, drafts emails, and returns grounded results through FastAPI and Streamlit. Added layered guardrails, Langfuse prompt management and tracing, DeepEval evaluation, MLflow/DagsHub experiment tracking, noise-aware champion–challenger gates, GitHub Actions CI, Docker, and AWS CodeDeploy.
+                                </p>
+                                <a href="https://github.com/kartiksonaghela/llmops-agent" target="_blank" rel="noopener noreferrer" class="button button--flex button--small portfolio__button">
+                                    View on GitHub
+                                    <i class="uil uil-arrow-right button__icon"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="portfolio__content grid swiper-slide">
+                            <img src="./assets/img/transcript-rag.webp" alt="Transcript RAG question-answering pipeline" class="portfolio__img">
+                            <div class="portfolio__data">
+                                <h3 class="portfolio__title">Transcript RAG Platform</h3>
+                                <p class="portfolio__description">
+                                    Built an end-to-end RAG platform for grounded question answering over video transcripts using Chroma, OpenAI embeddings, LangGraph, FastAPI, and Streamlit. Added input, retrieval, and answer guardrails; Langfuse prompt management and tracing; DeepEval golden-set evaluation; MLflow/DagsHub experiment tracking; and a Docker, GitHub Actions, and AWS deployment workflow.
+                                </p>
+                                <a href="https://github.com/kartiksonaghela/llmops-rag" target="_blank" rel="noopener noreferrer" class="button button--flex button--small portfolio__button">
+                                    View on GitHub
+                                    <i class="uil uil-arrow-right button__icon"></i>
+                                </a>
+                            </div>
+                        </div>
 
                         <div class="portfolio__content grid swiper-slide">
                             <img src="./assets/img/here-places-map.jpg" alt="World map marked with location pins" class="portfolio__img">
